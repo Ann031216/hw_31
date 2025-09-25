@@ -1,0 +1,57 @@
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  font-size: 17px;
+  margin: 0 auto;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #edf6f7;
+  background: linear-gradient(45deg, #7d8e94, #0c3446);
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.header {
+  padding: 18px 0;
+}
+
+#editorDiv, #editorTextarea {
+  width: 80%;
+  margin: 40px auto;
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#editorTextarea {
+  display: none; /* textarea прихована при завантаженні */
+  height: 200px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 40px auto;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  cursor: pointer;
+  background-color: #708392;
+}
+
+th:hover {
+  background-color: #333c42;
+}/*# sourceMappingURL=main.css.map */
